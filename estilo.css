@@ -117,8 +117,11 @@ h2 { font-size: clamp(36px, 4.4vw, 62px); line-height: 1.04; letter-spacing: -.0
 .estado { display: inline-flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 500; margin-top: 28px; color: var(--horno); }
 .estado::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--cobalto); box-shadow: 0 0 0 4px rgb(46 66 144 / .14); }
 .estado.cerrado::before { background: rgb(35 23 14 / .35); box-shadow: none; }
-.plato { position: relative; width: min(56vw, 860px, 100svh - var(--cabecera) - 48px); aspect-ratio: 1; justify-self: end;
-  margin-right: calc(-1 * min(clamp(40px, 11vw, 200px), (100vw - min(100vw - 2 * var(--margen), var(--ancho))) / 2 - 32px));
+/* El plato sale un poco por la derecha (--sangria), sin pasar del borde de la pantalla,
+   sin pisar el texto (100% es su columna) y sin pasar del alto de la pantalla */
+.plato { --sangria: min(clamp(40px, 11vw, 200px), (100vw - min(100vw - 2 * var(--margen), var(--ancho))) / 2 - 32px);
+  position: relative; width: min(56vw, 860px, 100svh - var(--cabecera) - 48px, 100% + var(--sangria)); aspect-ratio: 1; justify-self: end;
+  margin-right: calc(-1 * var(--sangria));
   filter: drop-shadow(22px 34px 34px rgb(35 23 14 / .2)) drop-shadow(3px 6px 8px rgb(35 23 14 / .16)); }
 .plato img { width: 100%; height: 100%; will-change: transform; }
 
