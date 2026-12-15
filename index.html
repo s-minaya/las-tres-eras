@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las Tres Eras · Panadería y cafetería en la Vega de Granada</title>
+<meta name="description" content="Panadería y cafetería con obrador propio en la Vega de Granada. Pan de masa madre hecho cada madrugada con harina de la Vega, desayunos, tartas por encargo y talleres de Navidad para niños.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FAF8F4">
+<meta property="og:title" content="Las Tres Eras · Panadería y cafetería">
+<meta property="og:description" content="Pan de masa madre hecho cada madrugada, en la Vega de Granada.">
+<meta property="og:image" content="https://s-minaya.github.io/las-tres-eras/img/plato-1100.webp">
+<link rel="icon" type="image/png" href="img/sello-cobalto.png">
+<link rel="preload" href="fuentes/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="cabecera" id="cabecera" data-tono="dia">
+  <a class="marca" href="#inicio" aria-label="Las Tres Eras, inicio">
+    <img class="oscuro" src="img/sello-cobalto.webp" alt="" width="240" height="221">
+    <img class="claro" src="img/sello-cal.webp" alt="" width="240" height="221">
+    <span>Las Tres Eras</span>
+  </a>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones">
+    <a href="#nuestra-casa">Nuestra casa</a>
+    <a href="#obrador">El obrador</a>
+    <a href="#carta">La carta</a>
+    <a href="#encargos">Encargos</a>
+    <a href="#talleres">Talleres</a>
+    <a href="#horario">Horario</a>
+    <a class="telefono" href="tel:+34958000000"><span>958 00 00 00</span></a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <section class="portada dia" id="inicio" data-tono="dia">
+    <div class="contenedor">
+      <div>
+        <h1 class="aparece" style="--i:0">Pan de masa madre, hecho cada madrugada.</h1>
+        <p class="entrada aparece" style="--i:1">Somos una panadería y cafetería con obrador propio en la Vega de Granada, a 10 km de la capital. Hacemos el pan con harina de la Vega, ponemos desayunos para empezar el día y hacemos tartas por encargo.</p>
+        <div class="botones aparece" style="--i:2">
+          <a class="boton" href="#carta">Ver la carta</a>
+          <a class="boton claro" href="#encargos">Encargar una tarta</a>
+        </div>
+        <p class="estado aparece" id="estado" style="--i:3" aria-live="polite">De lunes a sábado, de 7:00 a 14:00 y de 17:00 a 20:30.</p>
+      </div>
+      <div class="plato" aria-hidden="false">
+        <img id="plato" src="img/plato-1100.webp" srcset="img/plato-640.webp 640w, img/plato-1100.webp 1100w" sizes="(max-width: 980px) 100vw, 64vw" width="1100" height="1100" alt="Una hogaza de masa madre sobre un plato de cerámica de Fajalauza, azul y blanco" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="casa lino seccion" id="nuestra-casa" data-tono="dia" aria-labelledby="t-casa">
+    <div class="contenedor">
+      <div class="arco">
+        <img src="img/era-vega-800.webp" srcset="img/era-vega-800.webp 800w, img/era-vega-1536.webp 1448w" sizes="(max-width: 980px) 100vw, 56vw" width="1448" height="1086" loading="lazy" alt="Una era de piedra en la Vega, con chopos y Sierra Nevada nevada al fondo">
+      </div>
+      <div>
+        <span class="etiqueta">Nuestra casa</span>
+        <h2 id="t-casa">Nos llamamos como las tres eras del pueblo.</h2>
+        <p class="entrada">Las eras son los círculos de piedra donde se trillaba el trigo cada verano. En lo alto del pueblo había tres.</p>
+        <p> Ya no se trilla en ellas, pero el trigo de la Vega sigue llegando a nuestro obrador, hecho harina. Con esa harina hacemos el pan cada madrugada, con masa madre y sin prisa.</p>
+        <p class="firma">Charo, panadera</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="banda anochece" data-tono="noche" aria-hidden="true"></div>
+
+  <section class="obrador noche seccion" id="obrador" data-tono="noche" aria-labelledby="t-obrador">
+    <div class="contenedor">
+      <div class="escena">
+        <div class="foto">
+          <img src="img/obrador-800.webp" srcset="img/obrador-800.webp 800w, img/obrador-1536.webp 1536w" sizes="(max-width: 980px) 100vw, 62vw" width="1536" height="1024" loading="lazy" alt="Manos enharinadas sobre una hogaza en el obrador, con el horno de leña encendido al fondo">
+        </div>
+        <div class="texto">
+          <span class="etiqueta">De madrugada</span>
+          <h2 id="t-obrador">Mientras el pueblo duerme, Antonio enciende el horno.</h2>
+          <p class="entrada">Nuestra hogaza lleva harina de la Vega, agua, masa madre y sal. Nada más. Lo que la hace buena es el tiempo.</p>
+          <div class="dato"><b>16 h</b><span>de reposo en frío, como mucho, antes de entrar en el horno</span></div>
+        </div>
+      </div>
+      <ol class="proceso" aria-label="Cómo se hace la hogaza">
+        <li><h3>La tarde anterior</h3><p>Amasamos, doblamos la masa cada media hora y formamos las hogazas en sus cestas.</p></li>
+        <li><h3>Toda la noche</h3><p>La masa reposa en la nevera, de 12 a 16 horas. Ahí coge el sabor.</p></li>
+        <li><h3>De madrugada</h3><p>Al horno, a 250 °C con vapor. Después, otros 25 minutos a 220 °C.</p></li>
+        <li><h3>Antes de las 7:00</h3><p>Se enfría sobre la rejilla y sale al mostrador. A esa hora, Antonio ya se ha ido a dormir.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="banda noche-a-madrugada" data-tono="noche" aria-hidden="true"></div>
+
+  <section class="reparto madrugada partida" id="reparto" data-tono="noche" aria-labelledby="t-reparto">
+    <div class="partida-rejilla">
+      <div class="foto">
+        <img src="img/reparto-800.webp" srcset="img/reparto-800.webp 800w, img/reparto-1536.webp 1536w" sizes="(max-width: 980px) 100vw, 50vw" width="1536" height="1024" loading="lazy" alt="Cestas y cajas de pan junto a la puerta iluminada del obrador, y la furgoneta abierta, todavía de noche">
+      </div>
+      <div class="texto">
+        <span class="etiqueta">A las 6:30</span>
+        <h2 id="t-reparto">Diego sale con la furgoneta hacia Granada.</h2>
+        <p class="entrada">Cada mañana llevamos pan de obrador a cafeterías de Granada, para que lo tengan recién hecho a la hora del desayuno. Sobre las 10:00, Diego ya está de vuelta.</p>
+        <div class="aviso-cafeterias">
+          <h3>¿Tienes una cafetería en Granada?</h3>
+          <p>Si quieres pan de obrador para tus desayunos, llama a Charo y te cuenta cómo trabajamos.</p>
+          <a href="tel:+34958000000">Llamar al 958 00 00 00</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="banda amanece" data-tono="noche" aria-hidden="true"></div>
+
+  <section class="abrimos dia seccion" id="abrimos" data-tono="dia" aria-labelledby="t-abrimos">
+    <div class="contenedor">
+      <div class="cabeza">
+        <span class="etiqueta">A las 7:00</span>
+        <h2 id="t-abrimos">Abrimos la puerta. El pan ya está en las cestas.</h2>
+        <p class="entrada">Lucía enciende la cafetera y llena la vitrina con lo que ha salido del obrador esa madrugada. Lo que no se vende, no se tira: se aprovecha.</p>
+      </div>
+      <div class="foto-ancha">
+        <img src="img/mostrador-800.webp" srcset="img/mostrador-800.webp 800w, img/mostrador-1536.webp 1536w" sizes="100vw" width="1536" height="1024" loading="lazy" alt="El mostrador de la panadería, con estanterías de pan, la vitrina de dulces y un plato de Fajalauza en la pared">
+      </div>
+      <div class="mostrador">
+        <h3>Del obrador</h3>
+        <p>Todo lo dulce y el pan salen de nuestro obrador. Cada cosa, con sus alérgenos.</p>
+        <ul class="lista">
+          <li><span class="nombre">Hogaza de masa madre, 950 g</span><span class="precio">4,20 €</span><span class="alergenos">Gluten</span></li>
+          <li><span class="nombre">Piononos</span><span class="precio">1,80 €</span><span class="alergenos">Gluten, huevo y leche</span></li>
+          <li><span class="nombre">Torrijas</span><span class="precio">2,00 €</span><span class="alergenos">Gluten, huevo y leche</span></li>
+          <li><span class="nombre">Tarta de queso, la ración</span><span class="precio">3,50 €</span><span class="alergenos">Leche, huevo y gluten</span></li>
+          <li><span class="nombre">Bizcocho de plátano, la ración</span><span class="precio">2,20 €</span><span class="alergenos">Gluten, huevo y frutos de cáscara (nueces)</span></li>
+          <li><span class="nombre">Regañás con sésamo, 200 g</span><span class="precio">2,50 €</span><span class="alergenos">Gluten y sésamo</span></li>
+          <li><span class="nombre">Merengues</span><span class="precio">0,80 €</span><span class="alergenos">Huevo</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="dia"><div class="contenedor"><div class="cenefa" aria-hidden="true"></div></div></div>
+
+  <section class="desayunos dia partida" id="carta" data-tono="dia" aria-labelledby="t-desayunos">
+    <div class="partida-rejilla">
+      <div class="foto">
+        <img src="img/desayuno-800.webp" srcset="img/desayuno-800.webp 800w, img/desayuno-1536.webp 1536w" sizes="(max-width: 980px) 100vw, 50vw" width="1536" height="1024" loading="lazy" alt="Una tostada de hogaza con tomate en un plato de Fajalauza y un café con leche, sobre una mesa de mármol al sol">
+      </div>
+      <div class="texto">
+        <span class="etiqueta">Por la mañana</span>
+        <h2 id="t-desayunos">Desayunos con nuestro pan.</h2>
+        <p class="entrada">La tostada, siempre de hogaza. Siéntate en la cafetería o llévatelo puesto.</p>
+        <div class="carta-bloque">
+          <h3>Tostadas</h3>
+          <ul class="lista">
+            <li><span class="nombre">Con aceite y tomate</span><span class="precio">2,20 €</span><span class="alergenos">Gluten</span></li>
+            <li><span class="nombre">Con mantequilla y mermelada</span><span class="precio">2,00 €</span><span class="alergenos">Gluten y leche</span></li>
+            <li><span class="nombre">Con aceite, tomate y jamón</span><span class="precio">3,50 €</span><span class="alergenos">Gluten</span></li>
+          </ul>
+        </div>
+        <div class="carta-bloque">
+          <h3>Para beber</h3>
+          <ul class="lista">
+            <li><span class="nombre">Café solo</span><span class="precio">1,30 €</span></li>
+            <li><span class="nombre">Cortado o café con leche</span><span class="precio">1,50 €</span><span class="alergenos">Leche</span></li>
+            <li><span class="nombre">Con bebida de avena, en lugar de leche</span><span class="precio">+0,30 €</span><span class="alergenos">Gluten (avena), y ya no lleva leche</span></li>
+            <li><span class="nombre">Infusión</span><span class="precio">1,40 €</span></li>
+            <li><span class="nombre">Zumo de naranja natural</span><span class="precio">2,80 €</span></li>
+          </ul>
+        </div>
+        <p class="nota">Todo se hace en el mismo obrador, con harina, huevo, leche, nueces, almendra y sésamo. Si tienes una alergia fuerte, dínoslo: te contamos cómo se hace cada cosa y decides tú.</p>
+        <a class="documento" href="documentos/carta.pdf" download><b>La carta completa</b><span>Precios y alérgenos de todo. PDF, 300 KB</span><i>Descargar</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="encargos lino partida" id="encargos" data-tono="dia" aria-labelledby="t-encargos">
+    <div class="partida-rejilla">
+      <div class="foto">
+        <img src="img/encargos-800.webp" srcset="img/encargos-800.webp 800w, img/encargos-1536.webp 1536w" sizes="(max-width: 980px) 100vw, 50vw" width="1536" height="1024" loading="lazy" alt="Una tarta de queso con los bordes tostados en su papel de horno y un roscón de Reyes con fruta escarchada y almendra">
+      </div>
+      <div class="texto">
+        <span class="etiqueta">Con 48 horas</span>
+        <h2 id="t-encargos">Tu tarta, por encargo.</h2>
+        <p class="entrada">La tarta de queso necesita una noche entera en la nevera. Por eso te pedimos 48 horas, contadas desde que pagas la señal.</p>
+        <div class="tartas">
+          <div class="tarta">
+            <h3>Tarta de queso</h3>
+            <p>Entera, de 24 cm, para 12 personas. Con los bordes tostados y el centro tierno.</p>
+            <div class="precio">32 €</div>
+            <p>Leche, huevo y gluten</p>
+          </div>
+          <div class="tarta">
+            <h3>Roscón de Reyes</h3>
+            <p>Mediano, para 8 personas, con fruta escarchada y almendra. Solo en Navidad.</p>
+            <div class="precio">22 €</div>
+            <p>Relleno de nata, 26 €. Gluten, huevo, leche, almendra y sulfitos</p>
+          </div>
+        </div>
+        <ol class="pasos" aria-label="Cómo se encarga">
+          <li><span>Ven al mostrador o llámanos al <a href="tel:+34958000000">958 00 00 00</a>, de 9:00 a 13:00.</span></li>
+          <li><span>Dinos tu nombre, un teléfono, qué quieres y qué día y a qué hora lo recoges.</span></li>
+          <li><span>Paga la señal: 10 € por tarta y 5 € por roscón. Con eso, tu encargo ya está hecho.</span></li>
+        </ol>
+        <div class="navidad" id="aviso-roscon">
+          <p><strong>Roscones de Reyes:</strong> encárgalo hasta el lunes 4 de enero a las 14:00 y recógelo el 5 o el 6 de enero.</p>
+        </div>
+        <a class="documento" href="documentos/condiciones-de-los-encargos.pdf" download><b>Condiciones de los encargos</b><span>Plazos, señal, recogida y Navidad. PDF, 280 KB</span><i>Descargar</i></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="banda atardece" data-tono="noche" aria-hidden="true"></div>
+
+  <section class="talleres noche seccion" id="talleres" data-tono="noche" aria-labelledby="t-talleres">
+    <div class="contenedor">
+      <div class="arriba">
+        <div class="foto">
+          <img src="img/taller-800.webp" srcset="img/taller-800.webp 800w, img/taller-1536.webp 1536w" sizes="(max-width: 980px) 100vw, 52vw" width="1536" height="1024" loading="lazy" alt="Manos de niños montando un árbol de Navidad de kiwi, fresas y arándanos en un plato, con luces de Navidad al fondo">
+        </div>
+        <div>
+          <span class="etiqueta">Los domingos por la tarde</span>
+          <h2 id="t-talleres">Talleres de Navidad para niños.</h2>
+          <p class="entrada">Con la tienda cerrada, los niños cocinan en nuestra cafetería con Charo y Lucía, y se llevan a casa lo que hacen.</p>
+        </div>
+      </div>
+      <ul class="fechas">
+        <li data-fecha="2026-12-20">
+          <div class="dia-mes"><span class="numero">20</span><span class="mes">de diciembre</span></div>
+          <h3>Árbol de Navidad de frutas y yogur</h3>
+          <p>Sin horno. De 4 a 10 años. Lleva leche (el yogur).</p>
+        </li>
+        <li data-fecha="2026-12-27">
+          <div class="dia-mes"><span class="numero">27</span><span class="mes">de diciembre</span></div>
+          <h3>Galletas de Navidad para decorar</h3>
+          <p>De 6 a 10 años. Llevan gluten, huevo y leche.</p>
+        </li>
+        <li data-fecha="2027-01-03">
+          <div class="dia-mes"><span class="numero">3</span><span class="mes">de enero</span></div>
+          <h3>Mini roscón</h3>
+          <p>Sin fruta escarchada ni almendra. De 6 a 10 años. Lleva gluten, huevo y leche.</p>
+        </li>
+      </ul>
+      <div class="condiciones">
+        <span><b>De 17:00 a 18:30</b></span>
+        <span><b>8 €</b> por niño y taller; el segundo hermano, 6 €</span>
+        <span><b>12 plazas</b> por taller</span>
+        <span>Te apuntas en el mostrador</span>
+      </div>
+      <a class="documento" href="documentos/talleres-de-navidad.pdf" download><b>Normas e inscripción</b><span>Qué traer, alergias, recogida y fotos. PDF, 320 KB</span><i>Descargar</i></a>
+    </div>
+  </section>
+
+  <section class="vernos noche seccion" id="horario" data-tono="noche" aria-labelledby="t-vernos">
+    <div class="contenedor">
+      <div class="cenefa separador" aria-hidden="true"></div>
+      <div>
+        <span class="etiqueta">Ven a vernos</span>
+        <h2 id="t-vernos">Te esperamos con el pan recién hecho.</h2>
+        <p class="entrada">Estamos en la Vega de Granada, a 10 km de la capital. Si vienes por primera vez, llámanos y te contamos cómo llegar.</p>
+        <a class="telefono-grande" href="tel:+34958000000">958 00 00 00</a>
+        <p class="entrada">Los encargos por teléfono, de 9:00 a 13:00.</p>
+      </div>
+      <div>
+        <table class="horario">
+          <caption>Horario</caption>
+          <tbody>
+            <tr data-dias="1"><th scope="row">Lunes</th><td>7:00 a 14:00 y 17:00 a 20:30</td></tr>
+            <tr data-dias="2"><th scope="row">Martes</th><td>7:00 a 14:00 y 17:00 a 20:30</td></tr>
+            <tr data-dias="3"><th scope="row">Miércoles</th><td>7:00 a 14:00 y 17:00 a 20:30</td></tr>
+            <tr data-dias="4"><th scope="row">Jueves</th><td>7:00 a 14:00 y 17:00 a 20:30</td></tr>
+            <tr data-dias="5"><th scope="row">Viernes</th><td>7:00 a 14:00 y 17:00 a 20:30</td></tr>
+            <tr data-dias="6"><th scope="row">Sábado</th><td>7:00 a 14:00 y 17:00 a 20:30</td></tr>
+            <tr data-dias="0"><th scope="row">Domingo</th><td>8:00 a 14:00</td></tr>
+          </tbody>
+        </table>
+        <div class="navidad-horario" id="horario-navidad">
+          <h3>En Navidad</h3>
+          <ul>
+            <li>El 24 y el 31 de diciembre, cerramos a las 14:00.</li>
+            <li>El 25 de diciembre y el 1 de enero, cerrado.</li>
+            <li>El 6 de enero, de 8:00 a 14:00.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie noche" data-tono="noche">
+  <div class="contenedor">
+    <div class="cenefa" aria-hidden="true"></div>
+    <img src="img/logo-cal.webp" alt="Las Tres Eras, panadería y cafetería" width="700" height="610" loading="lazy">
+    <nav aria-label="Documentos">
+      <a href="documentos/carta.pdf" download>La carta, con alérgenos</a>
+      <a href="documentos/condiciones-de-los-encargos.pdf" download>Condiciones de los encargos</a>
+      <a href="documentos/talleres-de-navidad.pdf" download>Talleres de Navidad</a>
+    </nav>
+    <small>© <span id="anio">2026</span> Las Tres Eras. Panadería y cafetería en la Vega de Granada.</small>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
