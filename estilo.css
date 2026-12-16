@@ -358,3 +358,9 @@ h2 { font-size: clamp(36px, 4.4vw, 62px); line-height: 1.04; letter-spacing: -.0
 .lino .copiable .copiar { background: var(--lino); }
 .lino .momento code { background: var(--cal); }
 .momento .rejilla-docs, .momento .direcciones { margin-top: 20px; }
+.pasos { list-style: none; counter-reset: paso; margin: 32px 0 0; padding: 0; display: grid; gap: clamp(36px, 4vw, 56px); }
+.pasos li { counter-increment: paso; display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 20px; align-items: start; }
+.pasos li::before { content: counter(paso); grid-row: span 2; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--cobalto); color: var(--cal); font: 400 24px/1 var(--titulo); }
+.pasos p { margin: 8px 0 16px; font-size: clamp(19px, 1.5vw, 21px); }
+.pasos img, .pasos .accion { grid-column: 2; justify-self: start; }
+.pasos img { width: 100%; max-width: 1000px; height: auto; border-radius: 6px; box-shadow: 0 1px 2px rgb(35 23 14 / .12), 0 8px 28px rgb(35 23 14 / .10); }
