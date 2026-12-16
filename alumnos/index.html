@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Si no has traído documentos</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF8F4">
+<link rel="icon" type="image/png" href="../img/sello-cobalto.png">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body class="pagina-taller">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="cabecera con-fondo" data-tono="dia">
+  <a class="marca" href="../" aria-label="Las Tres Eras, la web de la panadería">
+    <img class="oscuro" src="../img/sello-cobalto.webp" alt="" width="240" height="221">
+    <span>Las Tres Eras</span>
+  </a>
+</header>
+
+<main id="contenido">
+
+  <section class="taller-portada dia">
+    <div class="contenedor">
+      <span class="etiqueta">El taller del jueves</span>
+      <h1>Si no has traído documentos.</h1>
+      <p class="entrada">Elige uno de lo tuyo. Los PDF se descargan y se suben a tu cuaderno con <b>Añadir fuentes</b>. Las páginas web, con «Copiar la dirección», y se pegan en <b>Añadir fuentes → Sitios web</b>.</p>
+    </div>
+  </section>
+
+  <section class="seccion lino" aria-label="Documentos para elegir">
+    <div class="contenedor">
+      <ul class="temas">
+        <li><span class="tema">Hostelería</span><b>La carta de un gastrobar, con sus alérgenos</b><a class="accion" href="reserva/carta-gastrobar.pdf" download>Descargar el PDF</a></li>
+        <li><span class="tema">Estudiar un temario</span><b>La Constitución española, del BOE</b><a class="accion" href="reserva/constitucion-espanola.pdf" download>Descargar el PDF</a><small>El texto consolidado del BOE. Para las tarjetas, el Título I (páginas 4 a 12).</small></li>
+        <li><span class="tema">Buscar trabajo</span><b>Una oferta de dependienta y cómo preparar la entrevista</b><a class="accion" href="reserva/oferta-y-entrevista.pdf" download>Descargar el PDF</a></li>
+        <li><span class="tema">Seguros</span><b>Pelayo, condiciones generales del seguro de hogar</b><a class="accion" href="https://www.pelayo.com/documents/3939881/10877939/ccgg_hogar_es_230524AA.pdf/4e736eba-3bf3-b451-5fa2-2daa3e872d84" target="_blank" rel="noopener">Abrir el PDF</a><small>Se abre en otra pestaña: guárdalo con el botón de descargar.</small></li>
+        <li><span class="tema">Coches y furgonetas</span><b>La etiqueta ambiental, en la página de la DGT</b><button type="button" class="copiar accion" data-texto="https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/index.html">Copiar la dirección</button></li>
+        <li><span class="tema">Productos de limpieza</span><b>Ficha de seguridad de la sosa cáustica</b><a class="accion" href="https://assets.leroymerlin.es/is/content/lmes/82046830-0110q-es/sosa-caustica-mpl-1kg-en-perlas.pdf" target="_blank" rel="noopener">Abrir el PDF</a><small>Se abre en otra pestaña: guárdalo con el botón de descargar.</small></li>
+        <li><span class="tema">Deporte con niños</span><b>Normas e inscripción de un torneo de pádel de menores</b><a class="accion" href="reserva/torneo-padel.pdf" download>Descargar el PDF</a></li>
+        <li><span class="tema">Explicárselo a un niño</span><b>UNICEF: cómo enseñar a tus hijos a lavarse las manos</b><button type="button" class="copiar accion" data-texto="https://www.unicef.org/parenting/es/salud/como-ensenar-hijos-lavarse-manos">Copiar la dirección</button></li>
+        <li><span class="tema">Cocina</span><b>Cinco recetas de casa</b><a class="accion" href="reserva/recetas-de-casa.pdf" download>Descargar el PDF</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie noche">
+  <div class="contenedor">
+    <div class="cenefa" aria-hidden="true"></div>
+    <img src="../img/logo-cal.webp" alt="Las Tres Eras, panadería y cafetería" width="700" height="610" loading="lazy">
+  </div>
+</footer>
+
+<p class="aviso-copiado" role="status" aria-live="polite"></p>
+
+<script>
+  // Copiar la dirección del botón
+  const aviso = document.querySelector('.aviso-copiado');
+  let reloj;
+  document.addEventListener('click', async e => {
+    const b = e.target.closest('.copiar');
+    if (!b) return;
+    const texto = b.dataset.texto;
+    try { await navigator.clipboard.writeText(texto); }
+    catch {
+      const t = document.createElement('textarea'); t.value = texto; document.body.append(t); t.select();
+      document.execCommand('copy'); t.remove();
+    }
+    const antes = b.dataset.antes || b.textContent; b.dataset.antes = antes;
+    b.textContent = 'Copiado'; b.classList.add('hecho');
+    aviso.textContent = 'Copiado. Ahora pégalo en Gemini Notebook.'; aviso.classList.add('visible');
+    clearTimeout(reloj);
+    reloj = setTimeout(() => { b.textContent = antes; b.classList.remove('hecho'); aviso.classList.remove('visible'); }, 2200);
+  });
+</script>
+</body>
+</html>

@@ -352,3 +352,9 @@ h2 { font-size: clamp(36px, 4.4vw, 62px); line-height: 1.04; letter-spacing: -.0
   .copiable { grid-template-columns: minmax(0, 1fr); }
   .copiable .copiar { justify-self: start; }
 }
+/* La página del taller, en el orden del jueves (16/12/2026) */
+.pagina-taller [id] { scroll-margin-top: 96px; }
+.lino .copiable { background: var(--cal); }
+.lino .copiable .copiar { background: var(--lino); }
+.lino .momento code { background: var(--cal); }
+.momento .rejilla-docs, .momento .direcciones { margin-top: 20px; }
