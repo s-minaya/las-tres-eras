@@ -46,6 +46,10 @@
           <p>Pulsa <b>«Subir archivos»</b> y elige tu documento. Si esta ventana no te sale, pulsa <b>«+ Añadir fuentes»</b>, arriba a la izquierda.</p>
           <img src="img/paso-2-subir-archivos.jpg" alt="El cuaderno nuevo, con la ventana para añadir fuentes y el botón «Subir archivos» marcado." width="1400" height="687" loading="lazy">
         </li>
+        <li>
+          <p><b>Dile cómo tiene que contestar.</b> Arriba a la derecha, pulsa <b>⋮</b> (los tres puntos) → <b>«Configurar chat»</b> → <b>«Personalizado»</b>. Pega esto, elige <b>«Más corta»</b> y pulsa <b>«Guardar»</b>.</p>
+          <div class="copiable"><pre>Contesta en español, con frases cortas. Si es algo que hay que hacer, en pasos numerados. Usa solo lo que pone en los documentos; si algo no está, dilo claramente y no lo completes por tu cuenta. No quites nunca avisos, tiempos ni cantidades.</pre><button type="button" class="copiar">Copiar</button></div>
+        </li>
       </ol>
     </div>
   </section>
@@ -81,13 +85,13 @@
 <p class="aviso-copiado" role="status" aria-live="polite"></p>
 
 <script>
-  // Copiar la dirección del botón
+  // Copiar: el texto del bloque, o la dirección del botón
   const aviso = document.querySelector('.aviso-copiado');
   let reloj;
   document.addEventListener('click', async e => {
     const b = e.target.closest('.copiar');
     if (!b) return;
-    const texto = b.dataset.texto;
+    const texto = b.dataset.texto || b.closest(".copiable").querySelector("pre").textContent;
     try { await navigator.clipboard.writeText(texto); }
     catch {
       const t = document.createElement('textarea'); t.value = texto; document.body.append(t); t.select();
